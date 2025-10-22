@@ -1,21 +1,23 @@
 import './App.css';
-import MiLista from '../lista/MiLista';
-import Footer from '../footer/Footer';
-import Header from '../header/Header';
+import  MiLista from '../lista/MiLista';
+import Header from '../header/Header.js';
+import Footer from '../footer/Footer.js';
 
-function App() {
+
+function App(props) {
+
+  
   return (
     <div className="App">
       <Header/>
-      <h1>Hola mundo</h1>
-      <h2>Este es mi primer componente React</h2>
-      <div className='Parrafo'>
-        <p>Bienvenido a mi aplicacion, esto fue creado con JS en React</p>
-        <MiLista titulo="Personas" nombre1="Juan" nombre2="Pedro" nombre3="Adri" nombre4="Sergio"/>
-        <MiLista titulo="Personas 2" nombre1="Juan" nombre2="Pedro" nombre3="Adri" nombre4="Sergio"/> 
-        <MiLista titulo="Personas 3" nombre1="Juan" nombre2="Pedro" nombre3="Adri" nombre4="Sergio"/> 
-      </div>
-      <Footer/>
+        <h1>Mi aplicacion </h1>
+        
+        <div className="Parrafo">
+          <p>Este es mi contenido de la app</p>
+          <MiLista/>
+        </div>
+        
+        <Footer/>
     </div>
   );
 }
